@@ -1,0 +1,31 @@
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Icon?
+
+*.icloud
+.*.icloud
+
+# ---- JetBrains IDE (WebStorm / IntelliJ) ----
+.idea/
+
+# ---- VS Code ----
+.vscode/
+
+*.swp
+*.swo
+*~
+
+.env
+.env.*
+
+.claude/settings.local.json
+
+*.csv
+*.md
+*.png
+*.pdf
+tenant-emails.txt
+landlord-approval-emails.txt
+Interview_demo/
